@@ -60,7 +60,7 @@ plot(fw2);
 
   <img width="1919" height="1003" alt="Screenshot 2025-11-15 082450" src="https://github.com/user-attachments/assets/8edc30d2-0752-4bd4-b427-3a403a5f3243" />
   
-  ![WhatsApp Image 2025-11-28 at 12 15 01_77f9b81c](https://github.com/user-attachments/assets/bdd7b2a5-c472-419c-8c58-744e3aef2313)
+![WhatsApp Image 2025-12-04 at 11 28 46 PM](https://github.com/user-attachments/assets/2a44fcaa-c8cf-4d20-b8ad-d018365254e0)
 
   
  # RESULT:
